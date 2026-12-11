@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">CryptoWatch</string>
+    <string name="crypto">Криптовалюта</string>
+    <string name="fiat">Фиатная валюта</string>
+    <string name="refresh_quote">Обновить котировку</string>
+    <string name="loading_quote">Загрузка котировки…</string>
+    <string name="price_unavailable">Котировка ещё не получена</string>
+    <string name="quote_value">1 %1$s = %2$s %3$s</string>
+    <string name="interval">Интервал, сек.</string>
+    <string name="default_interval" translatable="false">60</string>
+    <string name="start_timer">Включить таймер</string>
+    <string name="stop_timer">Отключить таймер</string>
+    <string name="invalid_interval">Введите целое число секунд больше нуля</string>
+    <string name="quote_history">История котировок</string>
+    <string name="empty_history">Здесь появятся полученные котировки.</string>
+    <string name="error_api_key">CoinDesk отклонил запрос. Проверьте ключ API.</string>
+    <string name="error_rate_limit">Достигнут лимит запросов CoinDesk. Попробуйте позже.</string>
+    <string name="error_service">CoinDesk не вернул корректный ответ. Попробуйте позже.</string>
+    <string name="error_quote">CoinDesk не вернул котировку для этой пары.</string>
+    <string name="error_connection">Не удалось подключиться к CoinDesk. Проверьте интернет и повторите запрос.</string>
+    <string name="error_history">Не удалось открыть или сохранить историю котировок.</string>
 </resources>
